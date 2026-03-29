@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:veg_app_flutter/main.dart';
+import 'package:sabji_mart/main.dart';
 
 void main() {
   testWidgets('Veg app smoke test', (WidgetTester tester) async {

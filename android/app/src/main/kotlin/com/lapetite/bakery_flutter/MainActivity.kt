@@ -1,4 +1,4 @@
-package com.lapetite.veg_app_flutter
+package com.lapetite.sabji_mart
 
 import io.flutter.embedding.android.FlutterActivity
 
