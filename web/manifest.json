@@ -1,6 +1,6 @@
 {
-    "name": "veg_app_flutter",
-    "short_name": "veg_app_flutter",
+    "name": "sabji_mart",
+    "short_name": "sabji_mart",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
